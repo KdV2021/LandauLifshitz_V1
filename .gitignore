@@ -1,0 +1,9 @@
+*.fdb_latexmk
+*.log
+*.xdv
+*.aux
+*.fls
+*.synctex.gz
+*.toc
+*.out
+*.syntex(busy)
