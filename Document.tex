@@ -1,0 +1,133 @@
+\usepackage{hyperref}% For link, hyperlink and etc.
+\usepackage[dvipsnames]{xcolor} %get accessed to more colors
+\hypersetup{
+ colorlinks = true,
+ linkcolor = Turquoise,
+ filecolor = magenta,
+ urlcolor = NavyBlue
+}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsthm}
+\usepackage{graphicx}
+\usepackage{lscape}
+\usepackage{color}
+\usepackage{multirow}
+\usepackage{tikz, mathpazo}
+\usetikzlibrary{shapes.geometric, arrows}
+\usetikzlibrary{calc}
+\usepackage{float}
+\usepackage{yfonts}
+\usepackage{fontspec}
+\usepackage{simplewick}
+\usepackage{slashed} %Slash symbol in QFT
+\usepackage{indentfirst}\setlength{\parindent}{2em}
+\usepackage{subfiles}
+\usepackage{tikz-feynman} % For drawing Feynman diagram
+\usepackage{tikz-cd} % For drawing commutative diagram
+\usepackage[a4paper,margin=1.2cm]{geometry} %Setting the margin of the document
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{adjustbox} % Adjust the size of tables
+\usepackage{tabularx} % Used to break lines in a table automatically.
+\usepackage{makecell} % The package used to break lines in a table.
+\usepackage{csquotes} % Used to quote other people's sayings
+\usepackage{mathtools}
+
+%%%%
+\newtheorem{defn}{Definition}
+\newtheorem{claim}{Claim}[subsection]
+\newtheorem{thm}{Theorem}[subsection]
+\newtheorem{cor}[thm]{Corollary}
+\newtheorem{ax}{Axiom}
+\newtheorem{lem}{lemma}
+\newtheorem{rem}{Remark}
+\newtheorem{prop}{Proposition}
+\newtheorem{ex}{Example}
+
+%%%% Commands that are used frequently
+
+%%%%For image, domain, etc.
+\newcommand{\Ima}{\rm{Im}}
+%%%%For differential operators
+\newcommand{\Lap}{\bigtriangleup}
+
+%%%%For brackets
+\newcommand{\lrb}{\left(}
+\newcommand{\rrb}{\right)}
+\newcommand{\lsb}{\left[}
+\newcommand{\rsb}{\right]}
+\newcommand{\lcb}{\left\{}
+\newcommand{\rcb}{\right\}}
+
+%%%%For balk letters used in equation
+\newcommand{\mbR}{\mathbb{R}}
+\newcommand{\mbC}{\mathbb{C}}
+\newcommand{\mbK}{\mathbb{K}}
+\newcommand{\mbN}{\mathbb{N}}
+\newcommand{\mbZ}{\mathbb{Z}}
+\newcommand{\mbH}{\mathbb{H}}
+
+%%%%For Lie algebra letters
+\newcommand{\mfa}{\mathfrak{a}}
+\newcommand{\mfb}{\mathfrak{b}}
+\newcommand{\mfg}{\mathfrak{g}}
+\newcommand{\mfh}{\mathfrak{h}}
+
+%%%%For vector
+\newcommand{\mbfa}{\mathbf{a}}
+\newcommand{\mbfb}{\mathbf{b}}
+\newcommand{\mbfg}{\mathbf{g}}
+\newcommand{\mbfh}{\mathbf{h}}
+\newcommand{\mbfx}{\mathbf{x}}
+\newcommand{\mbfr}{\mathbf{r}}
+\newcommand{\mbfu}{\mathbf{u}}
+
+%%%%For mathcal
+
+\newcommand{\mcI}{\mathcal{I}}
+\newcommand{\mcJ}{\mathcal{J}}
+\newcommand{\mcK}{\mathcal{K}}
+\newcommand{\mcA}{\mathcal{A}}
+\newcommand{\mcB}{\mathcal{B}}
+\newcommand{\mcC}{\mathcal{C}}
+\newcommand{\mcO}{\mathcal{O}}
+\newcommand{\mcD}{\mathcal{D}}
+\newcommand{\mcE}{\mathcal{E}}
+\newcommand{\mcF}{\mathcal{F}}
+\newcommand{\mcL}{\mathcal{L}}
+\newcommand{\mcU}{\mathcal{U}}
+
+
+%%%% For set operation
+\newcommand{\dcup}{\sqcup} %disjoint union
+\newcommand{\sminus}{\setminus} % backslash in set operation
+
+%%%%For text colors
+\newcommand{\cb}{\color{blue}}
+\newcommand{\cre}{\color{red}}
+
+%%%%For Greek letters
+\newcommand{\vphi}{\varphi}
+
+%%%%For differential operators
+\iffalse
+\newcommand{\dt}[1]{\frac{d}{dt}}
+\fi
+
+%%%% For \begin{#} \end{#}
+\newcommand{\beq}{\begin{equation}}
+\newcommand{\eeq}{\end{equation}}
+\newcommand{\bitem}{\begin{itemize}}
+\newcommand{\eitem}{\end{itemize}}
+\newcommand{\balign}{\begin{aligned}}
+\newcommand{\ealign}{\end{aligned}}
+\newcommand{\bpf}{\begin{proof}}
+\newcommand{\epf}{\end{proof}}
+\newcommand{\bcases}{\begin{cases}}
+\newcommand{\ecases}{\end{cases}}
+\newcommand{\babstract}{\begin{abstract}}
+\newcommand{\eabstract}{\end{abstract}}
+
+%%%%
