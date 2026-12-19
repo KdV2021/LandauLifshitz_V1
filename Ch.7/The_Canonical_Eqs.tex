@@ -8,5 +8,39 @@ mechanical states of a system, but thus is not the only prescription. In the
 study of certain problems such as hidden symmetries, the description using
 generalized coordinates and momenta may have advantages. The approach is called
 \emph{Hamilton's formalism}, which is related to \emph{Lagrange's formalism} by
-\emph{Legendre transformation}.
+\emph{Legendre transformation}.\\
+
+If we assume that the Lagrangian is a function of generalized coordinates and
+velocities, then its total differential is 
+
+\beq
+\balign
+d\mcL &= \sum_{i}\frac{\partial\mcL}{\partial q_{i}}dq_{i}
+    + \sum_{i}\frac{\partial\mcL}{\partial\dot{q}_{i}}d\dot{q}_{i}\\
+      &= \sum_{i}\dot{p}_{i}dq_{i} + \sum_{i}p_{i}d\dot{q}_{i}
+\ealign
+\eeq
+by the Euler-Lagrange equation and the definition of generalized momenta. Thus,
+
+\beq
+\balign
+d\lrb \sum_{i}p_{i}\dot{q}_{i} - \mcL\rrb &= \sum_{i}p_{i}d\dot{q}_{i}
++ \sum_{i}\dot{q}_{i}dp_{i} - \sum_{i}\dot{p}_{i}dq_{i}
+- \sum_{i}p_{i}d\dot{q}_{i}\\
+                                          &= \sum_{i}\dot{q}_{i}dp_{i}
+                                          - \sum_{i}\dot{p}_{i}dq_{i}
+\ealign.
+\eeq
+If we define 
+
+\beq
+\mcH:=\sum_{i}p_{i}\dot{q}_{i} - \mcL,
+\eeq
+then we have the following two equations:
+
+\beq
+\dot{q}_{i} = \frac{\partial\mcH}{\partial p_{i}},\hspace{2mm} \dot{p}_{i}
+= -\frac{\partial\mcH}{\partial q_{i}}.
+\eeq
+The two equations are called \emph{Hamilton's equations}.
 \end{document}
