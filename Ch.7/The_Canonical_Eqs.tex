@@ -42,5 +42,27 @@ then we have the following two equations:
 \dot{q}_{i} = \frac{\partial\mcH}{\partial p_{i}},\hspace{2mm} \dot{p}_{i}
 = -\frac{\partial\mcH}{\partial q_{i}}.
 \eeq
-The two equations are called \emph{Hamilton's equations}.
+The two equations are called \emph{Hamilton's equations}. In \emph{Hamilton's
+formalism}, the set of $2s$ \emph{first-order} differential equations replace
+$s$ \emph{second-order} equations in \emph{Lagrange's formalism}. An immediate
+consequence of preceding discussion is:
+
+\beq
+\boxed{
+\balign
+\frac{d\mcH}{dt} &= \sum_{i}\frac{\partial\mcH}{\partial q_{i}}\dot{q}_{i}
++ \sum_{i} \frac{\partial\mcH}{\partial p_{i}}\dot{p}_{i}
++ \frac{\partial\mcH}{\partial t}\\
+                 &= \sum_{i}-\dot{p}_{i}\dot{q}_{i} + \sum_{i}
+                 \dot{q}_{i}\dot{p}_{i} + \frac{\partial\mcH}{\partial t}
+                 = \frac{\partial \mcH}{\partial t}
+\ealign
+}.
+\eeq
+Thus, if $\mcH$ does not depend on time explicitly, then
+
+\beq
+    \underbrace{\frac{d\mcH}{dt} = \frac{\partial\mcH}{dt}
+    = 0}_{\text{\emph{energy conservation}}}
+\eeq
 \end{document}
